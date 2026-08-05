@@ -1,6 +1,6 @@
 # ¡Hola! 👋
 
-![Beauchef 851](descargas/beaucheff_851.jpeg)
+![beaucheff_851.jpeg](beaucheff_851.jpeg)
 
 ## Soy Agustín Solís Meza
 
